@@ -1,0 +1,18 @@
+# Java build/artifacts
+/bin/
+/*.class
+
+# IDE files
+/.idea/
+*.iml
+*.ipr
+*.iws
+/.project
+/.classpath
+/.settings/
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
